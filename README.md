@@ -20,12 +20,16 @@ Department of Biomedical Engineering, **Kyung Hee University**
 I work on **transcranial focused ultrasound (tFUS)** and **image-guided navigation**,
 building simulation and computer-vision tools that help deliver focused ultrasound precisely to targets in the brain.
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/dlehdbs22/dlehdbs22/main/assets/tfus_focus.gif" width="560" alt="Time-reversal focusing of a curved phased array through a skull layer" /><br>
-<sub>Skull-corrected focusing by time reversal: a 64-element arc array refocuses through a heterogeneous skull layer onto the target (+).<br>
-2-D acoustic FDTD written from scratch in NumPy · <a href="https://github.com/dlehdbs22/dlehdbs22/blob/main/assets/src/tfus_focus_fdtd.py">source</a></sub>
-</div>
-<br>
+<table>
+<tr>
+<td width="50%" align="center"><img src="https://raw.githubusercontent.com/dlehdbs22/dlehdbs22/main/assets/roi_steering.gif" width="100%" alt="3-D ROI filled by focus steering of a hemispherical array" /></td>
+<td width="50%" align="center"><img src="https://raw.githubusercontent.com/dlehdbs22/dlehdbs22/main/assets/depth_tracking.gif" width="100%" alt="RGB-D head tracking: depth, face mesh and 6-DoF pose" /></td>
+</tr>
+<tr>
+<td align="center" valign="top"><sub><b>3-D ROI steering</b> · a 256-element hemispherical array steers its focus through 99 planned spots to fill an irregular ROI (91&nbsp;% coverage) · <a href="https://github.com/dlehdbs22/dlehdbs22/blob/main/assets/src/roi_steering_3d.py">source</a></sub></td>
+<td align="center" valign="top"><sub><b>Markerless head tracking</b> · synthetic RGB-D head: depth → face mesh &amp; landmarks → 6-DoF pose by rigid registration (~1° error) · <a href="https://github.com/dlehdbs22/dlehdbs22/blob/main/assets/src/depth_head_tracking.py">source</a></sub></td>
+</tr>
+</table>
 
 | Area | Focus |
 |---|---|
