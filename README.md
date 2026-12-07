@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Doyoon Lee 👋
+# Doyoon Lee (Eli Lee) 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4F7CC2&center=true&vCenter=true&width=560&lines=Transcranial+Focused+Ultrasound;Image-Guided+Navigation;Computer+Vision+for+Medicine" alt="Transcranial Focused Ultrasound · Image-Guided Navigation · Computer Vision for Medicine" />
 
