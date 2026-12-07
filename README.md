@@ -1,15 +1,15 @@
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3C88,50:2E5899,100:2BB3C0&height=200&section=header&text=Doyoon%20Lee%20(Eli%20Lee)&fontSize=48&fontColor=ffffff&fontAlignY=36&animation=fadeIn" width="100%" alt="Doyoon Lee (Eli Lee)" />
 
-# Doyoon Lee (Eli Lee) 👋
+<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4F7CC2&center=true&vCenter=true&width=560&lines=Transcranial+Focused+Ultrasound;Image-Guided+Navigation;Computer+Vision+for+Medicine" alt="Transcranial Focused Ultrasound · Image-Guided Navigation · Computer Vision for Medicine" />
 
 Graduate researcher at the **[Medical Imaging Guided Therapy Lab (MIGT)](https://github.com/MIGT-Lab)**<br>
 Department of Biomedical Engineering, **Kyung Hee University**
 
-[![MIGT Lab](https://img.shields.io/badge/Lab-MIGT-A51C30?style=flat-square&logo=github&logoColor=white)](https://github.com/MIGT-Lab)
+[![MIGT Lab](https://img.shields.io/badge/Lab-MIGT-1F3C88?style=flat-square&logo=github&logoColor=white)](https://github.com/MIGT-Lab)
 [![Website](https://img.shields.io/badge/Website-migt.khu.ac.kr-2E5899?style=flat-square)](https://migt.khu.ac.kr)
-[![Email](https://img.shields.io/badge/Email-dlehdbs22%40khu.ac.kr-555555?style=flat-square)](mailto:dlehdbs22@khu.ac.kr)
+[![Email](https://img.shields.io/badge/Email-dlehdbs22%40khu.ac.kr-1F8A96?style=flat-square)](mailto:dlehdbs22@khu.ac.kr)
 
 </div>
 
@@ -19,6 +19,13 @@ Department of Biomedical Engineering, **Kyung Hee University**
 
 I work on **transcranial focused ultrasound (tFUS)** and **image-guided navigation**,
 building simulation and computer-vision tools that help deliver focused ultrasound precisely to targets in the brain.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/dlehdbs22/dlehdbs22/main/assets/tfus_focus.gif" width="560" alt="Time-reversal focusing of a curved phased array through a skull layer" /><br>
+<sub>Skull-corrected focusing by time reversal: a 64-element arc array refocuses through a heterogeneous skull layer onto the target (+).<br>
+2-D acoustic FDTD written from scratch in NumPy · <a href="https://github.com/dlehdbs22/dlehdbs22/blob/main/assets/src/tfus_focus_fdtd.py">source</a></sub>
+</div>
+<br>
 
 | Area | Focus |
 |---|---|
@@ -48,3 +55,5 @@ building simulation and computer-vision tools that help deliver focused ultrasou
 <img src="https://img.shields.io/badge/Intel_RealSense-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="Intel RealSense" />
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2BB3C0,50:2E5899,100:1F3C88&height=120&section=footer" width="100%" alt="" />
