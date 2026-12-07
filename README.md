@@ -107,8 +107,18 @@ Full-wave simulation of how the coupling layer between transducer and scalp shap
 </p>
 
 <p align="center">
+<img src="https://raw.githubusercontent.com/dlehdbs22/dlehdbs22/main/assets/fields_array_drive.png" width="100%" alt="Per-element amplitude and phase of a 128-element array steered off-axis" /><br>
+<sub><b>Steering the array</b> · per-element drive amplitude (top) and phase (bottom) of a 128-element bowl as the focus moves off-axis</sub>
+</p>
+
+<p align="center">
 <img src="https://raw.githubusercontent.com/dlehdbs22/dlehdbs22/main/assets/fields_membrane.png" width="100%" alt="Acoustic pressure and intensity on a coupling membrane over a CT head model" /><br>
 <sub><b>Coupling layer</b> · pressure and net intensity on the coupling membrane, and a section through scalp, membrane and geometric rays</sub>
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/dlehdbs22/dlehdbs22/main/assets/fields_membrane_entry.png" width="100%" alt="Beam intensity entering the scalp for six transducer placements" /><br>
+<sub><b>Where the beam enters</b> · intensity crossing the scalp for six placements — dashed = geometric beam footprint, cyan = edge of the coupled area</sub>
 </p>
 
 > 🔒 Project code lives in private repositories. The animations are reproducible from the open scripts in [`assets/src`](https://github.com/dlehdbs22/dlehdbs22/tree/main/assets/src); field images are cropped from intermediate simulation outputs, without patient images or identifiers.
